@@ -1,0 +1,23 @@
+# Ashdown Roofing
+
+> Family-run roofers in Tampa Bay. Roof replacements, repairs and flat roofs with a 25-year workmanship warranty. This is a BuildrWeb concept demo, so contact details below are placeholders.
+
+Ashdown Roofing is based at 4100 Mill Lane, Suite 4, Tampa, FL 33609. Phone: (813) 555-0142. Opening hours: Mon to Sat 7am to 6pm, emergency line 24/7. Areas served: Tampa, Brandon, Riverview, Carrollwood, Temple Terrace, Wesley Chapel.
+
+## Pages
+- [Home](https://roofing.buildrweb.com/): overview of Ashdown Roofing, services, reviews, common questions and the estimate form
+- [Services](https://roofing.buildrweb.com/#services): Replacements, repairs, flat roofs, gutters, chimneys and inspections
+- [Our work](https://roofing.buildrweb.com/#work): Before and after comparison of a tile roof restoration
+- [How it works](https://roofing.buildrweb.com/#process): Free inspection, written estimate, the work and a 25-year warranty
+- [Reviews](https://roofing.buildrweb.com/#reviews): What homeowners say
+
+## Services
+- Roof replacement: Asphalt shingle, tile or metal. We tear off, check the decking, install new underlayment and re-cover, usually in three to five days for an average single-family home.
+- Repairs and leaks: Lifted shingles, cracked tiles, failed flashing. We find the real source of the leak, fix it, and photograph the repair so you can see what was done.
+- Flat roofs: TPO, EPDM and modified bitumen systems for additions, garages and porches, with a 20-year manufacturer-backed warranty.
+- Fascia, soffits and gutters: Low-maintenance aluminum and vinyl installed neatly, so rainwater goes where it should and the edges of your roof look as good as the top.
+- Chimneys and flashing: Tuckpointing, crown repair, new metal flashing and unused chimney removal, all done with full fall protection.
+- Roof inspections: A photo report for buying, selling or insurance claims, with a plain-language summary and honest advice on what needs doing now and what can wait.
+
+## Optional
+- [Robots](https://roofing.buildrweb.com/robots.txt)
